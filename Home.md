@@ -14,10 +14,17 @@
 > > * Every time an object is created using the new() keyword, at least one constructor is called.
 > > * Constructor overloading is based on the concept of polymorphism, where different constructors with the same name but different parameter lists can be called based on the arguments passed during object creation.
 
+> ## Need of Constructors in Java?
+> > * If we talk about a class then it will have some class variables (like length, breadth, and height). 
+> > * But when it comes to creating its object then there with no value defined for its dimensions. 
+> > * So constructors are used to assign values to the class variables at the time of object creation, either explicitly done by the programmer or by Java itself
 
-***
+> ## Rules for writing constructors are as follows?
+> > * The constructor(s) of a class must have the same name as the class name in which it resides.
+> > * A constructor in Java can not be abstract, final, static.
+> > * Access modifiers can be used in constructor declaration to control its access.
 
-![Image]("C:\Users\ganuk\OneDrive\Pictures\Screenshots\Screenshot 2024-02-13 211719.png")
+
 
 
 
