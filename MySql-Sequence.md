@@ -14,7 +14,7 @@
 
 ```
 CREATE TABLE example_table (
-    id INT AUTO_INCREMENT PRIMARY KEY,
+    id INT PRIMARY KEY,
     name VARCHAR(50)
 );
 ```
